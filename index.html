@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>SRM University | Admissions 2026-27 | Top Recruiters | Placement Excellence</title>
+    <meta name="description" content="Admission Open 2026-27 at SRM University. B.Tech, Hotel Management, Data Science, Cyber Security & more. 9670+ Offers. Industry-driven placement cell.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fefefe;
+            color: #1a2c3e;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* header - dark glass */
+        .header {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(12px);
+            box-shadow: none;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: nowrap;
+            padding: 10px 0;
+            gap: 20px;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .site-logo {
+            height: 70px;
+            width: auto;
+        }
+
+        .contact-header {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .contact-details {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #020101;
+            background: rgba(73, 35, 35, 0.12);
+            padding: 6px 14px;
+            border-radius: 60px;
+        }
+
+        .contact-item i {
+            color: #f39c12;
+        }
+
+        .btn-outline {
+            border: 1.5px solid #f39c12;
+            background: #0e0a0acf;
+            padding: 8px 20px;
+            border-radius: 40px;
+            font-weight: 600;
+            color: #ffffff;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .btn-outline:hover {
+            background: #f39c12;
+            color: #002B5C;
+        }
+
+        .hamburger {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.7rem;
+            cursor: pointer;
+            color: #000000;
+            z-index: 1001;
+        }
+
+        /* Hero - aspect ratio container so background fits perfectly on all screens */
+        .hero {
+            position: relative;
+            background: url('https://res.cloudinary.com/dmqqult5d/image/upload/v1778881340/Gemini_Generated_Image_jj6s5fjj6s5fjj6s_eisnch.png') center/cover no-repeat;
+            height: 0;
+            /* 16:9 aspect ratio – change the percentage to match your image if it's not 16:9 */
+            padding-bottom: 56.25%;
+            overflow: hidden;
+        }
+
+        /* Form card placed absolutely inside hero, left side */
+        .form-card {
+            position: absolute;
+            top: 50%;
+            left: 69%;
+            transform: translateY(-50%);
+            background: white;
+            border-radius: 22px;
+            padding: 16px 20px;
+            width: 350px;
+            max-width: 90%;
+            box-shadow: 0 30px 45px -15px rgba(0, 0, 0, 0.4);
+            color: #1a2c3e;
+            transition: 0.3s;
+            z-index: 2;
+        }
+        .form-close {
+            position: absolute;
+            top: 12px;
+            right: 16px;
+            background: none;
+            border: none;
+            font-size: 1.2rem;
+            cursor: pointer;
+            color: #aaa;
+            transition: 0.2s;
+            z-index: 5;
+        }
+        .form-close:hover {
+            color: #e67e22;
+        }
+        .form-card h3 {
+            font-size: 1.3rem;
+            font-weight: 800;
+            color: #002B5C;
+            margin-bottom: 3px;
+        }
+        .form-card p {
+            margin-bottom: 12px;
+            font-size: 0.78rem;
+            color: #555;
+        }
+        .input-group {
+            margin-bottom: 10px;
+        }
+        .input-group input,
+        .input-group select {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid #e0eef9;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            transition: 0.2s;
+            font-family: 'Inter', sans-serif;
+        }
+        .input-group input:focus,
+        .input-group select:focus {
+            outline: none;
+            border-color: #e67e22;
+            box-shadow: 0 0 0 3px rgba(230, 126, 34, 0.15);
+        }
+        .form-submit {
+            width: 100%;
+            background: #002B5C;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 40px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .form-submit:hover {
+            background: #e67e22;
+        }
+        .form-note {
+            font-size: 0.6rem;
+            margin-top: 10px;
+            text-align: center;
+            color: #888;
+        }
+
+        /* Hidden state for form */
+        .form-card.hidden-form {
+            display: none !important;
+        }
+
+        /* ========== VERTICAL INQUIRY TAB - Fixed on left edge ========== */
+        .inquiry-tab {
+            position: fixed;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            background: #e67e22;
+            color: #ffffff;
+            padding: 14px 7px;
+            border-radius: 0 10px 10px 0;
+            cursor: pointer;
+            z-index: 997;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            font-weight: 700;
+            font-size: 0.82rem;
+            letter-spacing: 3px;
+            box-shadow: 3px 0 18px rgba(0, 0, 0, 0.25);
+            transition: 0.25s;
+            border: none;
+            text-transform: uppercase;
+            user-select: none;
+        }
+        .inquiry-tab:hover {
+            background: #d35400;
+            padding-right: 11px;
+            box-shadow: 4px 0 22px rgba(0, 0, 0, 0.35);
+        }
+        .inquiry-tab i {
+            writing-mode: horizontal-tb;
+            margin-bottom: 6px;
+            font-size: 1rem;
+        }
+
+        /* ========== MODAL OVERLAY for popup ========== */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.65);
+            z-index: 9998;
+            backdrop-filter: blur(2px);
+        }
+        .modal-overlay.show {
+            display: block;
+        }
+
+        /* Form as centered popup (both desktop & mobile) */
+        .form-card.as-popup {
+            display: block !important;
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 9999;
+            width: 90%;
+            max-width: 370px;
+            margin-left: 0;
+            animation: popIn 0.3s ease-out;
+        }
+        @keyframes popIn {
+            from {
+                opacity: 0;
+                transform: translate(-50%, -50%) scale(0.85);
+            }
+            to {
+                opacity: 1;
+                transform: translate(-50%, -50%) scale(1);
+            }
+        }
+
+        /* ========== REST OF STYLES (unchanged) ========== */
+        .stats-highlight {
+            padding: 60px 0 40px;
+            background: #fbfdfe;
+        }
+        .stats-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 25px;
+            background: white;
+            border-radius: 50px;
+            padding: 30px 25px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.03);
+        }
+        .stat-card {
+            flex: 1;
+            text-align: center;
+            min-width: 130px;
+        }
+        .stat-card i {
+            font-size: 2rem;
+            color: #e67e22;
+        }
+        .big-num {
+            font-size: 2.3rem;
+            font-weight: 800;
+            color: #002B5C;
+        }
+        .slider-gallery {
+            background: #fef7f0;
+            padding: 70px 0;
+        }
+        .gallery-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 800;
+            color: #002B5C;
+            margin-bottom: 20px;
+        }
+        .slider-container {
+            position: relative;
+            max-width: 1100px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 32px;
+            box-shadow: 0 25px 40px -12px rgba(0, 0, 0, 0.2);
+        }
+        .slider {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .slide {
+            min-width: 100%;
+        }
+        .slide img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            padding: 12px 18px;
+            border-radius: 50%;
+            z-index: 10;
+        }
+        .slider-btn:hover {
+            background: #e67e22;
+        }
+        .prev {
+            left: 20px;
+        }
+        .next {
+            right: 20px;
+        }
+        .dots {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .dot {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #bbb;
+            margin: 0 5px;
+            cursor: pointer;
+        }
+        .dot.active {
+            background: #e67e22;
+            width: 28px;
+            border-radius: 10px;
+        }
+        .programs {
+            padding: 70px 0;
+            background: #ffffff;
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 40px;
+            color: #002B5C;
+        }
+        .btech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        .program-card {
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.05);
+            border: 1px solid #f0eae3;
+            transition: 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+        .program-card:hover {
+            transform: translateY(-6px);
+            border-color: #e67e22;
+        }
+        .program-img {
+            width: 100%;
+            height: 210px;
+            object-fit: cover;
+        }
+        .program-content {
+            padding: 20px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        .specialization-list {
+            list-style: none;
+            margin-top: 12px;
+            flex: 1;
+        }
+        .specialization-list li {
+            font-size: 0.85rem;
+            padding: 5px 0;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .program-carousel-container {
+            margin: 40px 0 60px;
+            position: relative;
+        }
+        .program-carousel {
+            position: relative;
+            overflow: hidden;
+            border-radius: 32px;
+            background: #f9fafc;
+        }
+        .program-carousel-slides {
+            display: flex;
+            transition: transform 0.5s ease-in-out;
+        }
+        .program-slide {
+            min-width: 100%;
+            display: flex;
+            flex-wrap: wrap;
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+        }
+        .program-slide-img {
+            flex: 1.2;
+            min-width: 240px;
+        }
+        .program-slide-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .program-slide-content {
+            flex: 1;
+            padding: 32px 28px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .program-slide-content h4 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            color: #002B5C;
+            margin-bottom: 12px;
+        }
+        .duration {
+            font-size: 0.9rem;
+            background: #eef2fa;
+            padding: 4px 12px;
+            border-radius: 40px;
+            margin-left: 12px;
+        }
+        .highlight {
+            font-size: 1rem;
+            color: #2c5a7a;
+            margin: 8px 0;
+        }
+        .badge {
+            display: inline-block;
+            background: #fef2e6;
+            color: #e67e22;
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 6px 16px;
+            border-radius: 40px;
+            margin: 12px 0;
+            width: fit-content;
+        }
+        .slide-cta {
+            display: inline-block;
+            background: #002B5C;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 40px;
+            text-decoration: none;
+            font-weight: 600;
+            width: fit-content;
+            transition: 0.2s;
+            margin-top: 8px;
+        }
+        .slide-cta:hover {
+            background: #e67e22;
+            transform: translateX(5px);
+        }
+        .carousel-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(0, 43, 92, 0.7);
+            color: white;
+            border: none;
+            font-size: 1.5rem;
+            padding: 12px 18px;
+            border-radius: 50%;
+            cursor: pointer;
+            z-index: 10;
+        }
+        .carousel-arrow:hover {
+            background: #e67e22;
+        }
+        .prev-arrow {
+            left: 16px;
+        }
+        .next-arrow {
+            right: 16px;
+        }
+        .program-dots {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .program-dots .dot {
+            display: inline-block;
+            width: 10px;
+            height: 10px;
+            background: #bbb;
+            border-radius: 50%;
+            margin: 0 6px;
+            cursor: pointer;
+        }
+        .program-dots .dot.active {
+            background: #e67e22;
+            width: 28px;
+            border-radius: 10px;
+        }
+        .recruiter-card {
+            background: white;
+            border-radius: 28px;
+            padding: 16px 8px;
+            text-align: center;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.02);
+            border: 1px solid #edf2f7;
+            transition: 0.2s;
+        }
+        .recruiter-card:hover {
+            transform: translateY(-5px);
+            border-color: #e67e22;
+        }
+        .recruiter-logo {
+            width: 90px;
+            height: 65px;
+            margin: 0 auto 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .recruiter-logo img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+        /* Recruiter sliding rows */
+        .recruiter-row {
+            overflow: hidden;
+            margin-bottom: 20px;
+            white-space: nowrap;
+        }
+        .recruiter-track {
+            display: flex;
+            gap: 20px;
+            width: fit-content;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+        }
+        .track-left {
+            animation-name: scrollLeft;
+            animation-duration: 25s;
+        }
+        .track-right {
+            animation-name: scrollRight;
+            animation-duration: 25s;
+        }
+        .recruiter-track .recruiter-card {
+            flex-shrink: 0;
+            white-space: normal;
+        }
+        @keyframes scrollLeft {
+            0%   { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        @keyframes scrollRight {
+            0%   { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+        }
+        .placement-section {
+            background: linear-gradient(120deg, #002B5C, #104c72);
+            color: white;
+            padding: 55px 0;
+            text-align: center;
+        }
+        .placement-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            gap: 35px;
+        }
+        .placement-number {
+            font-size: 2.6rem;
+            font-weight: 800;
+        }
+        .success-stories {
+            padding: 70px 0;
+            background: #fafafc;
+        }
+        .testimonial-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .testimonial-card {
+            background: white;
+            border-radius: 32px;
+            padding: 28px;
+            flex: 1;
+            border-left: 6px solid #e67e22;
+        }
+        .why-srm {
+            padding: 70px 0;
+            background: #ffffff;
+        }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .why-card {
+            text-align: center;
+            padding: 30px 20px;
+            background: #fefbf7;
+            border-radius: 36px;
+        }
+        .unique-experience {
+            background: linear-gradient(135deg, #fef9f2 0%, #ffffff 100%);
+            padding: 80px 0 70px;
+            border-top: 1px solid rgba(0, 43, 92, 0.08);
+            border-bottom: 1px solid rgba(0, 43, 92, 0.08);
+        }
+        .experience-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 50px;
+            align-items: center;
+        }
+        .exp-left {
+            flex: 1.2;
+            min-width: 280px;
+        }
+        .exp-left h2 {
+            font-size: 2.6rem;
+            font-weight: 800;
+            line-height: 1.2;
+            color: #002B5C;
+            margin-bottom: 20px;
+        }
+        .exp-left h2 span {
+            color: #e67e22;
+            display: block;
+            font-size: 2rem;
+            margin-top: 8px;
+        }
+        .exp-left p {
+            font-size: 1rem;
+            color: #2c3e4e;
+            line-height: 1.5;
+        }
+        .exp-right {
+            flex: 1;
+            min-width: 280px;
+        }
+        .exp-right img {
+            width: 100%;
+            border-radius: 28px;
+            transition: 0.3s;
+        }
+        .exp-right img:hover {
+            transform: scale(1.02);
+        }
+        .footer {
+            background: #0b2a38;
+            color: #cddfe7;
+            padding: 60px 0 25px;
+        }
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        .social-icons a {
+            color: #cddfe7;
+            font-size: 1.3rem;
+            margin-right: 15px;
+        }
+        .social-icons a:hover {
+            color: #e67e22;
+        }
+        .floating-wa {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            background: #25D366;
+            width: 55px;
+            height: 55px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: white;
+            cursor: pointer;
+            z-index: 99;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+        }
+        .toast-msg {
+            position: fixed;
+            bottom: 100px;
+            right: 20px;
+            background: #1f8b4c;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            display: none;
+            z-index: 999;
+            font-weight: 500;
+        }
+
+        /* ========== MOBILE RESPONSIVE ========== */
+        @media (max-width: 880px) {
+            .hamburger {
+                display: block;
+            }
+            .contact-header {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 85%;
+                background: rgba(247, 243, 243, 0.95);
+                backdrop-filter: blur(16px);
+                flex-direction: column;
+                align-items: flex-start;
+                padding: 28px 24px;
+                border-radius: 0 28px 28px 0;
+                box-shadow: 15px 20px 35px rgba(0, 0, 0, 0.2);
+                transition: left 0.3s ease-in-out;
+                z-index: 999;
+                gap: 18px;
+                border-right: 2px solid #e67e22;
+            }
+            .contact-header.show {
+                left: 0;
+            }
+            .contact-details {
+                flex-direction: column;
+                align-items: flex-start;
+                width: 100%;
+            }
+            .btn-outline {
+                width: 100%;
+                text-align: center;
+            }
+        }
+
+        @media (max-width: 768px) {
+            /* On mobile, hide the form inside the hero (it opens as popup) */
+            .form-card:not(.as-popup) {
+                display: none !important;
+            }
+            .slide img {
+                height: 320px;
+            }
+            .slider-btn {
+                padding: 8px 12px;
+                font-size: 1.3rem;
+            }
+            .inquiry-tab {
+                padding: 12px 5px;
+                font-size: 0.7rem;
+                letter-spacing: 2px;
+                border-radius: 0 8px 8px 0;
+            }
+        }
+
+        @media (max-width: 780px) {
+            .program-slide {
+                flex-direction: column;
+            }
+            .program-slide-img {
+                height: 220px;
+            }
+            .program-slide-content h4 {
+                font-size: 1.4rem;
+            }
+            .program-slide-content {
+                padding: 24px;
+            }
+            .carousel-arrow {
+                padding: 8px 12px;
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<div class="header">
+    <div class="container">
+        <div class="header-flex">
+            <div class="logo-area">
+                <img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778761143/logo_erio2k.jpg" alt="SRM Logo" class="site-logo">
+            </div>
+            <button class="hamburger" id="hamburgerBtn"><i class="fas fa-bars"></i></button>
+            <div class="contact-header" id="mobileMenu">
+                <div class="contact-details">
+                    <div class="contact-item"><i class="fas fa-phone-alt"></i> Admission: +91 9891844314,+91 74175493705</div>
+                    <div class="contact-item"><i class="fas fa-phone-alt"></i> Reception: 01232234305</div>
+                    <div class="contact-item"><i class="fas fa-envelope"></i> geetanjk@srmist.edu.in</div>
+                </div>
+                <button class="btn-outline" id="scrollFormBtn"><i class="fas fa-edit"></i> Apply Now</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========== VERTICAL INQUIRY TAB - Fixed on right edge ========== -->
+<button class="inquiry-tab" id="inquiryTab" title="Open Inquiry Form">
+    <i class="fas fa-question-circle"></i> INQUIRY
+</button>
+
+<!-- ========== MODAL OVERLAY ========== -->
+<div class="modal-overlay" id="modalOverlay"></div>
+
+<!-- ========== HERO SECTION ========== -->
+<section class="hero">
+    <!-- form placed directly inside hero, no extra container needed -->
+    <div class="form-card" id="leadFormCard">
+        <button class="form-close" id="closeFormBtn"><i class="fas fa-times"></i></button>
+        <h3>Apply Here</h3>
+        <p>Secure your seat for 2026-27</p>
+        <form id="conversionForm">
+            <div class="input-group"><input type="text" id="fullName" placeholder="Full Name *" required></div>
+            <div class="input-group"><input type="tel" id="mobile" placeholder="Mobile Number *" required></div>
+            <div class="input-group"><input type="email" id="email" placeholder="Email Address *" required></div>
+            <div class="input-group">
+                <select id="courseInterest" required>
+                    <option value="" disabled selected>Select Program</option>
+                    <option>B.Tech CSE (AI/ML)</option><option>B.Tech Data Science</option><option>B.Pharm</option>
+                    <option>B.Sc Hospitality (HHA)</option><option>BBA</option><option>BCA</option>
+                    <option>MBA</option><option>MCA Generative AI</option><option>Ph.D.</option>
+                </select>
+            </div>
+            <button type="submit" class="form-submit"><i class="fas fa-arrow-right"></i> Submit Enquiry →</button>
+            <div class="form-note">*Limited seats | Priority counselling</div>
+        </form>
+    </div>
+</section>
+
+<!-- stats counter section -->
+<section class="stats-highlight">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card"><i class="fas fa-briefcase"></i><div class="big-num counter" data-target="9670">0</div><div>No. Of Job Offers</div></div>
+            <div class="stat-card"><i class="fas fa-users"></i><div class="big-num counter" data-target="1010">0</div><div>Placement Drives</div></div>
+            <div class="stat-card"><i class="fas fa-chart-line"></i><div class="big-num counter" data-target="60">0</div><div>Highest CTC (LPA)</div></div>
+            <div class="stat-card"><i class="fas fa-chart-simple"></i><div class="big-num" data-target="7.3">7.3</div><div>Average CTC (LPA)</div></div>
+            <div class="stat-card"><i class="fas fa-medal"></i><div class="big-num counter" data-target="4532">0</div><div>Premium Offers</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- SLIDER GALLERY -->
+<section class="slider-gallery">
+    <div class="container">
+        <div class="gallery-title">Campus Highlights & Placements</div>
+        <div class="slider-container">
+            <div class="slider" id="slider">
+                <div class="slide"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778651724/campus_opmghu.jpg" alt="Campus Life"></div>
+                <div class="slide"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778759550/place44_jfgncy.jpg" alt="Placement Drive"></div>
+                <div class="slide"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778759550/placement_ydzfph.jpg" alt="Corporate Meet"></div>
+                <div class="slide"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778759550/place3_ameku5.jpg" alt="Student Success"></div>
+                <div class="slide"><img src="https://scontent.flko7-3.fna.fbcdn.net/v/t39.30808-6/485385349_3953854974830372_311669104537909069_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=127cfc&_nc_ohc=JXChmy_0v-MQ7kNvwEYAm43&_nc_oc=AdrITN8DI-MKudco7Lg4fk25UqsQwAZ5Yd_MI4HT-YsNGIUxvYabUOsySToj7IZ4UeA&_nc_zt=23&_nc_ht=scontent.flko7-3.fna&_nc_gid=GVhJV-W7jD6LKF_zd0u6xg&_nc_ss=7b2a8&oh=00_Af4JNPvyGzxK8pq-eb_yOdWOb2C2u3u8Zs34C2B_bpg07Q&oe=6A0B7C9E" alt="SRM Campus"></div>
+                <div class="slide"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778759550/place2_soy1r5.jpg" alt="Tech Lab"></div>
+            </div>
+            <button class="slider-btn prev" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+            <button class="slider-btn next" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+        <div class="dots" id="dotsContainer"></div>
+    </div>
+</section>
+
+<!-- ========== B.TECH PROGRAMS ========== -->
+<section class="programs" id="programsSection">
+    <div class="container">
+        <div class="section-title">B.Tech (4 Years) <span style="color:#e67e22;">Specializations</span></div>
+        <div class="btech-grid">
+            <div class="program-card">
+                <img class="program-img" src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778761595/formerss_jzijit.webp" alt="CSE">
+                <div class="program-content">
+                    <h4>Computer Science & Engg.</h4>
+                    <ul class="specialization-list">
+                        <li><i class="fas fa-laptop-code"></i> CSE (Core)</li>
+                        <li><i class="fas fa-brain"></i> AI & Machine Learning (CSE)</li>
+                        <li><i class="fas fa-chart-pie"></i> Data Science (CSE)</li>
+                        <li><i class="fas fa-cloud"></i> Cloud Computing (CSE)</li>
+                        <li><i class="fas fa-shield-alt"></i> Cyber Security (CSE)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="program-card">
+                <img class="program-img" src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778761545/itsss_r57ix4.jpg" alt="ECE">
+                <div class="program-content">
+                    <h4>Electronics & Comm.</h4>
+                    <ul class="specialization-list">
+                        <li><i class="fas fa-microchip"></i> ECE (Core)</li>
+                        <li><i class="fas fa-cogs"></i> VLSI Design & Technology (ECE)</li>
+                        <li><i class="fas fa-database"></i> ECE with Data Science (ECE)</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="program-card">
+                <img class="program-img" src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778761595/formerss_jzijit.webp" alt="Mechanical">
+                <div class="program-content">
+                    <h4>Mechanical & Automobile</h4>
+                    <ul class="specialization-list">
+                        <li><i class="fas fa-cog"></i> Mechanical (Core)</li>
+                        <li><i class="fas fa-robot"></i> ME with AI & ML (Mechanical)</li>
+                        <li><i class="fas fa-car"></i> Automobile Engineering (Mechanical)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Other Top Programs carousel -->
+        <div class="section-title">Other Top Programs</div>
+        <div class="program-carousel-container">
+            <div class="program-carousel" id="programCarousel">
+                <div class="program-carousel-slides" id="programSlides">
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778915689/filnalehotelmma_rpqia4.jpg" alt="B.Sc Hospitality"></div>
+                        <div class="program-slide-content">
+                            <h4>B.Sc Hospitality (HHA) <span class="duration">3 years</span></h4>
+                            <p class="highlight">The BSc in Hospitality and Hotel Management focuses on the core operational pillars of the service industry, covering front office management, housekeeping, food production, and beverage services. The curriculum emphasizes customer service, guest relations, and international hospitality etiquette to ensure professional standard operations. Paid internship + 100% placement record</p>
+                            <div class="badge">Top recruiters: Taj, Marriott, Oberoi</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://images.shiksha.com/mediadata/images/1611124222phpsaeX8B.jpeg" alt="B.Sc CS"></div>
+                        <div class="program-slide-content">
+                            <h4>B.Sc Computer Science <span class="duration">3 years</span></h4>
+                            <p class="highlight">The Bachelor of Science in Computer Science is an academic undergraduate degree that focuses heavily on the scientific, mathematical, and theoretical foundations of computing. Unlike application-focused degrees, this course emphasizes understanding algorithms, computational theory, discrete mathematics, and the architecture of computer systems alongside programming languages. Specializations in AI, Cloud, Cyber Security</p>
+                            <div class="badge">Avg CTC: 6.2 LPA · 100% placement assistance</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://srmrmp.edu.in/wp-content/uploads/2025/01/DSC09286-2.jpg" alt="BCA"></div>
+                        <div class="program-slide-content">
+                            <h4>BCA <span class="duration">3 years</span></h4>
+                            <p class="highlight">The Bachelor of Computer Applications is a foundational undergraduate degree that equips students with essential programming skills in languages like C++, Java, and Python. Throughout the program, you will learn how to design, develop, and test software applications, websites, and mobile apps.Full Stack, Data Science & Cloud electives</p>
+                            <div class="badge">Placement assistance · 6+ LPA avg</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://srmrmp.edu.in/wp-content/uploads/2025/01/DSC09286-2.jpg" alt="BCA Data Science"></div>
+                        <div class="program-slide-content">
+                            <h4>BCA - Data Science <span class="duration">3 years</span></h4>
+                            <p class="highlight">The BCA in Data Science infuses traditional computer application studies with advanced analytics, bridging the gap between programming and data interpretation. The curriculum focuses heavily on statistics, data visualization techniques, machine learning algorithms, and processing big data structures. Students are trained to collect, clean, and analyze massive volumes of corporate data to uncover hidden trends and actionable insights. Python, ML, Big Data & AI modules</p>
+                            <div class="badge">Industry-driven syllabus · 7 LPA avg</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://srmrmp.edu.in/wp-content/uploads/2025/01/System-Software-Lab.jpg" alt="MCA"></div>
+                        <div class="program-slide-content">
+                            <h4>MCA <span class="duration">2 years</span></h4>
+                            <p class="highlight">The Master of Computer Applications is a postgraduate program designed to provide advanced, application-oriented training in modern software development and corporate IT systems. The curriculum bridges the gap between academic theory and industry demands by focusing on advanced programming languages, enterprise cloud computing, mobile app development, and database architecture. Advanced software development, cloud & DevOps</p>
+                            <div class="badge">Highest CTC: 15 LPA · Limited seats</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://srmrmp.edu.in/wp-content/uploads/2025/01/System-Software-Lab.jpg" alt="MCA Generative AI"></div>
+                        <div class="program-slide-content">
+                            <h4>MCA - Generative AI <span class="duration">2 years</span></h4>
+                            <p class="highlight">The MCA in Generative AI is a highly specialized, cutting-edge postgraduate program that blends core software application development with advanced artificial intelligence engineering. This program trains students to build, fine-tune, and deploy AI models that can generate text, images, code, and synthetic data, utilizing architectures like Transformers and Large Language Models (LLMs). Cutting-edge Gen AI, NLP, LLMs & more</p>
+                            <div class="badge">Niche specialisation · Excellent placements</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://i.pinimg.com/736x/ff/9a/1f/ff9a1f4f5cb464b3eb9d1dea9cbc6455.jpg" alt="BBA"></div>
+                        <div class="program-slide-content">
+                            <h4>BBA <span class="duration">3 years</span></h4>
+                            <p class="highlight">The Bachelor of Business Administration delivers a foundational understanding of corporate operations, focusing heavily on core business principles like marketing, finance, human resources, and supply chain management. The program is designed to build leadership skills, strategic thinking, an entrepreneurial mindset, and effective professional communication. Marketing, Finance, HR & Entrepreneurship</p>
+                            <div class="badge">100% internship support · Avg 5.5 LPA</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://i.pinimg.com/736x/b2/b9/7f/b2b97fab420adedeb0f6c43592a6105a.jpg" alt="MBA"></div>
+                        <div class="program-slide-content">
+                            <h4>MBA <span class="duration">2 years</span></h4>
+                            <p class="highlight">The Master of Business Administration is an advanced postgraduate degree that provides intensive training in strategic corporate management, executive leadership, and global business frameworks. It allows professional specialization in high-impact areas such as Corporate Finance, Digital Marketing, Human Resources, or Data Analytics. Dual specialisation, global immersion program</p>
+                            <div class="badge">Highest CTC: 18 LPA · 150+ recruiters</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://i.pinimg.com/736x/45/09/1e/45091e206237e42b23f91a1c2ece2062.jpg" alt="B.Pharm"></div>
+                        <div class="program-slide-content">
+                            <h4>B.Pharma <span class="duration">4 years</span></h4>
+                            <p class="highlight">The Bachelor of Pharmacy is a specialized healthcare program focused on drug manufacturing, chemical compositions, and the physiological effects of medicines on the human body. Students spend significant time in modern laboratories learning biochemistry, pharmacology, and pharmaceutical analysis. PCI approved · ₹4.5 - 7 LPA avg package</p>
+                            <div class="badge">Top recruiters: Sun Pharma, Cipla, Dr. Reddy's</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778761595/formerss_jzijit.webp" alt="M.Tech CSE"></div>
+                        <div class="program-slide-content">
+                            <h4>M.Tech CSE <span class="duration">2 years</span></h4>
+                            <p class="highlight">The Master of Technology in Computer Science and Engineering is an advanced postgraduate degree that provides a deep dive into complex hardware-software integration and high-performance computing. The 2-year syllabus covers advanced data structures, distributed operating systems, cryptographic security, and large-scale parallel processing networks. Research-oriented, AI & data science focus</p>
+                            <div class="badge">Avg CTC: 8 LPA · GATE scholarship available</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                    <div class="program-slide">
+                        <div class="program-slide-img"><img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778761595/formerss_jzijit.webp" alt="M.Tech AI"></div>
+                        <div class="program-slide-content">
+                            <h4>M.Tech Artificial Intelligence <span class="duration">2 years</span></h4>
+                            <p class="highlight">The Master of Technology in Artificial Intelligence is an intensive, engineering-focused postgraduate degree designed for students with a strong technical or engineering background. The curriculum delivers rigorous training in deep learning, neural networks, robotics, computer vision, and predictive mathematical modeling. Deep learning, robotics, NLP and computer vision</p>
+                            <div class="badge">Industry collaborations · 9+ LPA avg</div>
+                            <a href="#" class="slide-cta">Apply Now →</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-arrow prev-arrow" id="prevProgram"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-arrow next-arrow" id="nextProgram"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="program-dots" id="programDots"></div>
+        </div>
+
+        
+<section class="placement-section">
+    <div class="container">
+        <h2 style="font-size:1.9rem;">Global Career Impact</h2>
+        <div class="placement-flex">
+            <div><div class="placement-number">9670+</div><div>No. Of Job Offers</div></div>
+            <div><div class="placement-number">60 LPA</div><div>Highest CTC</div></div>
+            <div><div class="placement-number">1010+</div><div>Drives</div></div>
+        </div>
+    </div>
+</section>
+
+<section class="success-stories">
+    <div class="container">
+        <div class="section-title">Student Success Voices</div>
+        <div class="testimonial-flex">
+            <div class="testimonial-card"><i class="fas fa-quote-left" style="color:#e67e22;"></i><p>"The placement training was phenomenal. I got placed at Amazon with great package."</p><strong>- Ananya, CSE</strong></div>
+            <div class="testimonial-card"><i class="fas fa-quote-left" style="color:#e67e22;"></i><p>"SRM's industry exposure helped me crack Deloitte. Mentorship is top notch."</p><strong>- Rohan, ECE</strong></div>
+            <div class="testimonial-card"><i class="fas fa-quote-left" style="color:#e67e22;"></i><p>"Dream company Microsoft! Thanks to dedicated placement cell."</p><strong>- Priya, CSE-AI</strong></div>
+        </div>
+    </div>
+</section>
+
+<section class="why-srm">
+    <div class="container">
+        <div class="section-title">Why SRM Stands Out</div>
+        <div class="why-grid">
+            <div class="why-card"><i class="fas fa-laptop-code"></i><h3>Future-ready Labs</h3><p>AI, Data Science, 24/7 access</p></div>
+            <div class="why-card"><i class="fas fa-globe"></i><h3>Semester Abroad Program</h3><p>Collaborations with MIT, Stanford</p></div>
+            <div class="why-card"><i class="fas fa-chalkboard-user"></i><h3>Industry Curriculum</h3><p>NSDC aligned, hackathons</p></div>
+            <div class="why-card"><i class="fas fa-briefcase"></i><h3>100% Placement Assistance</h3><p>100% assistance, 150+ companies</p></div>
+        </div>
+    </div>
+</section>
+
+<section class="unique-experience">
+    <div class="container">
+        <div class="experience-grid">
+            <div class="exp-left">
+                <h2>Beyond Securing Your Future, <span>Studying at SRM University is a Unique Lifetime Experience</span></h2>
+                <p>A multidisciplinary destination of learning and innovation, propelling quality in higher education through extensive research, a global campus diversity, a unique learning exposure and a record of being among India's most awarded private universities.</p>
+            </div>
+            <div class="exp-right">
+                <img src="https://res.cloudinary.com/dmqqult5d/image/upload/v1778879555/61n-iclXbsL._AC_UF894_1000_QL80__qmk8wy.jpg" alt="Campus Life at SRM">
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div><h5>SRM-IST NCR Campus</h5><p>Meerut Rd, Modinagar, UP 201204</p><p>📞 +91 9891844314 ,+91 7417549370</p></div>
+            <div><h5>Quick Links</h5><ul style="list-style:none"><li>Admissions 2026</li></ul></div>
+            <div><h5>Programs</h5><ul><li>B.Tech</li><li>MBA/BBA</li><li>BCA/MCA</li><li>B.Pharma</li><li>B.Sc- CS</li><li>Hotel Management</li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>© 1997 SRM-IST | Admission Open 2026-27</p></div>
+    </div>
+</footer>
+
+<div class="floating-wa" id="whatsappFloat"><i class="fab fa-whatsapp"></i></div>
+<div id="toastMsg" class="toast-msg">✅ Enquiry submitted! Counsellor will call soon.</div>
+
+<script>
+    // Mobile menu
+    const hamburger = document.getElementById('hamburgerBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+        mobileMenu.classList.toggle('show');
+        const icon = hamburger.querySelector('i');
+        if (mobileMenu.classList.contains('show')) {
+            icon.classList.remove('fa-bars');
+            icon.classList.add('fa-times');
+        } else {
+            icon.classList.remove('fa-times');
+            icon.classList.add('fa-bars');
+        }
+    });
+    document.querySelectorAll('#mobileMenu .contact-item, #mobileMenu .btn-outline').forEach(el => {
+        el.addEventListener('click', () => {
+            mobileMenu.classList.remove('show');
+            hamburger.querySelector('i').classList.add('fa-bars');
+            hamburger.querySelector('i').classList.remove('fa-times');
+        });
+    });
+
+    // Popup form logic
+    const formCard = document.getElementById('leadFormCard');
+    const closeFormBtn = document.getElementById('closeFormBtn');
+    const scrollFormBtn = document.getElementById('scrollFormBtn');
+    const inquiryTab = document.getElementById('inquiryTab');
+    const modalOverlay = document.getElementById('modalOverlay');
+
+    function isMobile() {
+        return window.innerWidth <= 768;
+    }
+
+    function openForm() {
+        modalOverlay.classList.add('show');
+        formCard.classList.add('as-popup');
+        formCard.classList.remove('hidden-form');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeForm() {
+        modalOverlay.classList.remove('show');
+        formCard.classList.remove('as-popup');
+        formCard.classList.remove('hidden-form');
+        document.body.style.overflow = '';
+    }
+
+    inquiryTab.addEventListener('click', openForm);
+    scrollFormBtn.addEventListener('click', openForm);
+    closeFormBtn.addEventListener('click', closeForm);
+    modalOverlay.addEventListener('click', closeForm);
+
+    window.addEventListener('resize', () => {
+        if (isMobile() && !formCard.classList.contains('as-popup') && !formCard.classList.contains('hidden-form')) {
+            formCard.classList.add('hidden-form');
+        }
+    });
+
+    // Counter animation
+    const counters = document.querySelectorAll('.counter');
+    let animated = false;
+    const animateNumbers = () => {
+        if (animated) return;
+        animated = true;
+        counters.forEach(counter => {
+            const target = parseFloat(counter.getAttribute('data-target'));
+            let current = 0;
+            const increment = target / 50;
+            const update = () => {
+                current += increment;
+                if (current < target) {
+                    counter.innerText = Math.floor(current);
+                    requestAnimationFrame(update);
+                } else {
+                    counter.innerText = target;
+                }
+            };
+            update();
+        });
+    };
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => { if (entry.isIntersecting) { animateNumbers(); observer.disconnect(); } });
+    }, { threshold: 0.3 });
+    const statsSection = document.querySelector('.stats-highlight');
+    if (statsSection) observer.observe(statsSection);
+
+    // Main slider
+    const slider = document.getElementById('slider');
+    const slides = document.querySelectorAll('.slide');
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const dotsContainer = document.getElementById('dotsContainer');
+    let currentIndex = 0;
+    let autoInterval;
+    function updateSlider() {
+        slider.style.transform = `translateX(-${currentIndex * 100}%)`;
+        document.querySelectorAll('.dot').forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === currentIndex);
+        });
+    }
+    function nextSlide() { currentIndex = (currentIndex + 1) % slides.length; updateSlider(); resetAutoPlay(); }
+    function prevSlide() { currentIndex = (currentIndex - 1 + slides.length) % slides.length; updateSlider(); resetAutoPlay(); }
+    function resetAutoPlay() { clearInterval(autoInterval); autoInterval = setInterval(nextSlide, 4000); }
+    slides.forEach((_, i) => {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => { currentIndex = i; updateSlider(); resetAutoPlay(); });
+        dotsContainer.appendChild(dot);
+    });
+    prevBtn.addEventListener('click', prevSlide);
+    nextBtn.addEventListener('click', nextSlide);
+    autoInterval = setInterval(nextSlide, 4000);
+    updateSlider();
+
+    // Program carousel
+    const programSlides = document.getElementById('programSlides');
+    const programPrev = document.getElementById('prevProgram');
+    const programNext = document.getElementById('nextProgram');
+    const programDotsContainer = document.getElementById('programDots');
+    let programIndex = 0;
+    let programAutoInterval;
+    const programSlidesCount = document.querySelectorAll('.program-slide').length;
+    for (let i = 0; i < programSlidesCount; i++) {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (i === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => {
+            programIndex = i;
+            updateProgramSlider();
+            resetProgramAuto();
+        });
+        programDotsContainer.appendChild(dot);
+    }
+    function updateProgramSlider() {
+        programSlides.style.transform = `translateX(-${programIndex * 100}%)`;
+        document.querySelectorAll('#programDots .dot').forEach((dot, idx) => {
+            dot.classList.toggle('active', idx === programIndex);
+        });
+    }
+    function nextProgramSlide() { programIndex = (programIndex + 1) % programSlidesCount; updateProgramSlider(); resetProgramAuto(); }
+    function prevProgramSlide() { programIndex = (programIndex - 1 + programSlidesCount) % programSlidesCount; updateProgramSlider(); resetProgramAuto(); }
+    function resetProgramAuto() { clearInterval(programAutoInterval); programAutoInterval = setInterval(nextProgramSlide, 5000); }
+    programNext.addEventListener('click', nextProgramSlide);
+    programPrev.addEventListener('click', prevProgramSlide);
+    programAutoInterval = setInterval(nextProgramSlide, 5000);
+
+    // Form submit
+    const form = document.getElementById('conversionForm');
+    const toast = document.getElementById('toastMsg');
+    function showToast(msg) { toast.textContent = msg; toast.style.display = 'block'; setTimeout(() => toast.style.display = 'none', 4500); }
+    form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('fullName').value.trim();
+        const mobile = document.getElementById('mobile').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const course = document.getElementById('courseInterest').value;
+        if (!name || !mobile || !email || !course) return alert('Please fill all fields');
+        showToast("🎉 Application submitted! Counsellor will call you soon.");
+        form.reset();
+        closeForm();
+    });
+
+    // WhatsApp float
+    document.getElementById('whatsappFloat').addEventListener('click', () => {
+        window.open('https://wa.me/919891844314?text=Hello%20SRM%2C%20I%20want%20admission%20details%202026', '_blank');
+    });
+</script>
+</body>
+</html>
